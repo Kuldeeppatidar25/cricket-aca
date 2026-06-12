@@ -1,0 +1,269 @@
+.coaches {
+  background: linear-gradient(135deg, #0f3460 0%, #16213e 50%, #1a1a2e 100%);
+  padding: 6rem 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.coaches::after {
+  content: '';
+  position: absolute;
+  bottom: -50%;
+  left: -50%;
+  width: 800px;
+  height: 800px;
+  background: radial-gradient(circle, rgba(255, 107, 107, 0.1) 0%, transparent 70%);
+  border-radius: 50%;
+}
+
+.coaches .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.coaches-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.coach-card {
+  background: linear-gradient(135deg, rgba(255, 193, 7, 0.08) 0%, rgba(255, 107, 107, 0.08) 100%);
+  border: 2px solid rgba(255, 193, 7, 0.3);
+  border-radius: 20px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+.coach-card::before {
+  content: '';
+  position: absolute;
+  top: -100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(255, 193, 7, 0.15) 0%, rgba(255, 107, 107, 0.15) 100%);
+  transition: top 0.4s ease;
+  z-index: 0;
+}
+
+.coach-card:hover::before {
+  top: 0;
+}
+
+.coach-card:hover {
+  border-color: #ffc107;
+  transform: translateY(-15px);
+  box-shadow: 0 20px 50px rgba(255, 193, 7, 0.3);
+}
+
+.coach-icon {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+  display: inline-block;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, rgba(255, 193, 7, 0.2) 0%, rgba(255, 107, 107, 0.2) 100%);
+  border-radius: 50%;
+  animation: rotate 3s linear infinite;
+  position: relative;
+  z-index: 1;
+}
+
+.coach-icon-badge {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 140px;
+  height: 140px;
+  background: radial-gradient(circle, rgba(139, 122, 184, 0.4) 0%, rgba(100, 80, 140, 0.3) 100%);
+  border-radius: 50%;
+  animation: float 3s ease-in-out infinite;
+  position: relative;
+  z-index: 1;
+  line-height: 1;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+}
+
+.coach-card h3 {
+  font-size: 1.6rem;
+  color: #ffc107;
+  margin: 1rem 0 0.5rem 0;
+  font-weight: 700;
+  position: relative;
+  z-index: 1;
+}
+
+.coach-title {
+  color: #ff6b6b;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0 0 1rem 0;
+  position: relative;
+  z-index: 1;
+}
+
+.coach-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  justify-content: center;
+  margin: 1.5rem 0;
+  position: relative;
+  z-index: 1;
+}
+
+.detail-badge {
+  display: inline-block;
+  background: rgba(255, 193, 7, 0.2);
+  color: #ffc107;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border: 1px solid rgba(255, 193, 7, 0.5);
+}
+
+.detail-badge.experience {
+  background: rgba(255, 107, 107, 0.2);
+  color: #ff6b6b;
+  border-color: rgba(255, 107, 107, 0.5);
+}
+
+.coach-btn {
+  background: linear-gradient(135deg, #ffc107, #ff6b6b);
+  color: #000;
+  border: none;
+  padding: 0.7rem 1.8rem;
+  border-radius: 25px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+  position: relative;
+  z-index: 1;
+  font-size: 0.95rem;
+}
+
+.coach-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(255, 193, 7, 0.4);
+}
+
+.training-modules {
+  margin-top: 5rem;
+}
+
+.training-modules h3 {
+  font-size: 2.2rem;
+  color: #ff6b6b;
+  text-align: center;
+  margin: 0 0 3rem 0;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 900;
+}
+
+.modules-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.module {
+  background: linear-gradient(135deg, rgba(255, 107, 107, 0.1) 0%, rgba(255, 193, 7, 0.1) 100%);
+  border: 1px solid rgba(255, 193, 7, 0.3);
+  border-radius: 15px;
+  padding: 2rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.module::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 193, 7, 0.2), transparent);
+  transition: left 0.6s ease;
+}
+
+.module:hover::before {
+  left: 100%;
+}
+
+.module:hover {
+  background: linear-gradient(135deg, rgba(255, 107, 107, 0.2) 0%, rgba(255, 193, 7, 0.2) 100%);
+  border-color: #ffc107;
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(255, 193, 7, 0.2);
+}
+
+.module-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  animation: bounce 2s infinite;
+}
+
+.module:nth-child(2) .module-icon {
+  animation-delay: 0.2s;
+}
+
+.module:nth-child(3) .module-icon {
+  animation-delay: 0.4s;
+}
+
+.module:nth-child(4) .module-icon {
+  animation-delay: 0.6s;
+}
+
+.module h4 {
+  font-size: 1.4rem;
+  color: #ffc107;
+  margin: 1rem 0 0.5rem 0;
+  font-weight: 700;
+}
+
+.module p {
+  color: #b0b0b0;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .coaches {
+    padding: 3rem 1rem;
+  }
+
+  .section-header h2 {
+    font-size: 2rem;
+  }
+
+  .coaches-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .training-modules h3 {
+    font-size: 1.8rem;
+  }
+
+  .modules-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

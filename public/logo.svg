@@ -1,0 +1,18 @@
+<svg viewBox="0 0 800 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Cricket Bat -->
+  <g transform="translate(80, 50)">
+    <!-- Bat Handle -->
+    <rect x="25" y="60" width="20" height="80" fill="#8B7AB8" rx="10"/>
+    <!-- Bat Blade -->
+    <ellipse cx="35" cy="40" rx="35" ry="50" fill="#F5C9A8"/>
+    <!-- Ball -->
+    <circle cx="80" cy="100" r="18" fill="#E85D75"/>
+    <circle cx="80" cy="100" r="18" fill="none" stroke="#F5C9A8" stroke-width="3"/>
+  </g>
+  
+  <!-- FUTURE Text -->
+  <text x="280" y="140" font-family="Arial, sans-serif" font-size="120" font-weight="900" fill="#000000">FUTURE</text>
+  
+  <!-- Cricket Academy Text -->
+  <text x="280" y="220" font-family="Arial, sans-serif" font-size="60" font-weight="700" fill="#000000">Cricket Academy</text>
+</svg>
